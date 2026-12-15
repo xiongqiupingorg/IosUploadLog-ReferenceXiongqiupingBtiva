@@ -1,0 +1,6 @@
+Bundle ID 资源匹配：com.translator.camera.clue -> JXS9F93CZU
+证书查询结果：1 个 [ 'DISTRIBUTION' ]
+签名 profile 新建：bundleId=com.translator.camera.clue profile=appstore-com.translator.camera.clue-20261215093900663 [id=JSTH84TR4N] uuid=b3594c90-4677-4df2-a6e9-abaee99727aa
+Bundle ID 资源匹配：com.translator.camera.clue.watchkitapp.widgets -> 9286M5XQZ4
+签名 profile 新建：bundleId=com.translator.camera.clue.watchkitapp.widgets profile=appstore-com.translator.camera.clue.watchkitapp.widgets-20261215093902357 [id=H2MH56WG53] uuid=12b4e9d9-d8df-4030-a67e-df50e60d8ebe
+签名 bundleIds: com.translator.camera.clue(appstoreconnect, uuid=b3594c90-4677-4df2-a6e9-abaee99727aa), com.translator.camera.clue.watchkitapp.widgets(appstoreconnect, uuid=12b4e9d9-d8df-4030-a67e-df50e60d8ebe)

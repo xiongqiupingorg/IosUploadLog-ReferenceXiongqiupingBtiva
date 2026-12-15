@@ -1,0 +1,1 @@
+/Users/runner/work/ReferenceXiongqiupingBtiva/ReferenceXiongqiupingBtiva/ReferenceXiongqiupingBtiva.xcodeproj: error: Signing for "LiveTranslationWatch" requires a development team. Select a development team in the Signing & Capabilities editor. (in target 'LiveTranslationWatch' from project 'ReferenceXiongqiupingBtiva')
