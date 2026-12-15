@@ -1,0 +1,35 @@
+Command line invocation:
+    /Applications/Xcode_27.1.app/Contents/Developer/usr/bin/xcodebuild -list -workspace /Users/runner/work/ReferenceXiongqiupingBtiva/ReferenceXiongqiupingBtiva/ReferenceXiongqiupingBtiva.xcworkspace
+
+Information about workspace "ReferenceXiongqiupingBtiva":
+    Schemes:
+        GoogleDataTransport
+        GoogleDataTransport-GoogleDataTransport_Privacy
+        GoogleMLKit
+        GoogleToolboxForMac
+        GoogleToolboxForMac-GoogleToolboxForMac_Logger_Privacy
+        GoogleToolboxForMac-GoogleToolboxForMac_Privacy
+        GoogleUtilities
+        GoogleUtilities-GoogleUtilities_Privacy
+        GTMSessionFetcher
+        GTMSessionFetcher-GTMSessionFetcher_Core_Privacy
+        LiveTranslationWatch
+        LiveTranslationWatchWidgets
+        MLKitCommon
+        MLKitNaturalLanguage
+        MLKitTranslate
+        MLKitTranslate-MLKitTranslate_resource
+        nanopb
+        nanopb-nanopb_Privacy
+        Pods-ReferenceXiongqiupingBtiva
+        Pods-ReferenceXiongqiupingBtiva_Test
+        PromisesObjC
+        PromisesObjC-FBLPromises_Privacy
+        ReferenceXiongqiupingBtiva
+        ReferenceXiongqiupingBtiva_Test
+        SSZipArchive
+        SSZipArchive-SSZipArchive
+        TUPaysKit
+        UMCommon
+        UMDevice
+
