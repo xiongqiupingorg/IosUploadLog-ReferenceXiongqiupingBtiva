@@ -1,0 +1,6 @@
+Bundle ID 资源匹配：com.translator.camera.clue -> JXS9F93CZU
+证书查询结果：1 个 [ 'DISTRIBUTION' ]
+签名 profile 新建：bundleId=com.translator.camera.clue profile=appstore-com.translator.camera.clue-20261215094449292 [id=26AU77LTSS] uuid=753f26be-2df6-41a7-bba0-2d344689b3d5
+Bundle ID 资源匹配：com.translator.camera.clue.watchkitapp.widgets -> 9286M5XQZ4
+签名 profile 新建：bundleId=com.translator.camera.clue.watchkitapp.widgets profile=appstore-com.translator.camera.clue.watchkitapp.widgets-20261215094450028 [id=DHWDJ39JH3] uuid=52687787-ab3f-48ce-b447-6d9c96b889df
+Error: 签名预检失败（1 项）：LiveTranslationWatch (com.translator.camera.clue.watchkitapp) Bundle ID 查询未命中精确结果：expected=com.translator.camera.clue.watchkitapp returned=com.translator.camera.clue.watchkitapp.widgets | 待核对：LiveTranslationWatch (com.translator.camera.clue.watchkitapp) 暂无可用描述文件，需核对并启用 App Groups（group.com.qiuping.qp）

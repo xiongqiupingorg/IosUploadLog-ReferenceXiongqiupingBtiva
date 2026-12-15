@@ -1,0 +1,1 @@
+签名预检失败（1 项）：LiveTranslationWatch (com.translator.camera.clue.watchkitapp) Bundle ID 查询未命中精确结果：expected=com.translator.camera.clue.watchkitapp returned=com.translator.camera.clue.watchkitapp.widgets | 待核对：LiveTranslationWatch (com.translator.camera.clue.watchkitapp) 暂无可用描述文件，需核对并启用 App Groups（group.com.qiuping.qp） 
