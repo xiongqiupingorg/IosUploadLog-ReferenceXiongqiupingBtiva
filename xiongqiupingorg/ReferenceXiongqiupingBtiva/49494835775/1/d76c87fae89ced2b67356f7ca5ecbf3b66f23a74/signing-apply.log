@@ -1,0 +1,6 @@
+已更新 TargetAttributes 手动签名 target=2
+已更新签名配置：com.translator.camera.clue(2), com.translator.camera.clue.watchkitapp.widgets(2)；手动签名 target=2；项目级清理=0；xcconfig=0
+手动签名校验通过：
+target=ReferenceXiongqiupingBtiva config=Debug bundleId=com.translator.camera.clue profileUuid=39718cd9-3639-4f96-9261-5a77a112ce33 profileName=appstore-com.translator.camera.clue-20261215081112982 team=FQ7BWHQ6PN identity=Apple Distribution: FUYI XI TRADING CO. LIMITED (FQ7BWHQ6PN)
+target=ReferenceXiongqiupingBtiva config=Release bundleId=com.translator.camera.clue profileUuid=39718cd9-3639-4f96-9261-5a77a112ce33 profileName=appstore-com.translator.camera.clue-20261215081112982 team=FQ7BWHQ6PN identity=Apple Distribution: FUYI XI TRADING CO. LIMITED (FQ7BWHQ6PN)
+target=LiveTranslationWatchWidgets config=Release bundleId=com.translator.camera.clue.watchkitapp.widgets profileUuid=423d35d0-ee33-452b-94d2-52a9cb49453a profileName=appstore-com.translator.camera.clue.watchkitapp.widgets-20261215081113640 team=FQ7BWHQ6PN identity=Apple Distribution: FUYI XI TRADING CO. LIMITED (FQ7BWHQ6PN)

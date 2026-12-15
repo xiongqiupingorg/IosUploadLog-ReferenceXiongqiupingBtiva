@@ -1,0 +1,1 @@
+/Users/runner/work/ReferenceXiongqiupingBtiva/ReferenceXiongqiupingBtiva/ReferenceXiongqiupingBtiva.xcodeproj: error: Provisioning profile "appstore-com.translator.camera.clue-20261215081112982" doesn't include the com.apple.developer.group-session entitlement. (in target 'ReferenceXiongqiupingBtiva' from project 'ReferenceXiongqiupingBtiva')
