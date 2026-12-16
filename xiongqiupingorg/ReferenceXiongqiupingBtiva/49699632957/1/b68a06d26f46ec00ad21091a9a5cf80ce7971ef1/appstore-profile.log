@@ -1,0 +1,8 @@
+Bundle ID 资源匹配：com.translator.camera.clue -> JXS9F93CZU
+签名 profile 复用：bundleId=com.translator.camera.clue profile=appstore-com.translator.camera.clue-20261215094449292 [id=26AU77LTSS] uuid=753f26be-2df6-41a7-bba0-2d344689b3d5
+Bundle ID 资源匹配：com.translator.camera.clue.watchkitapp.widgets -> 9286M5XQZ4
+签名 profile 复用：bundleId=com.translator.camera.clue.watchkitapp.widgets profile=appstore-com.translator.camera.clue.watchkitapp.widgets-20261215085702058 [id=B7YQ8FFH6W] uuid=bb80964d-f939-4857-928f-f18912ff0b47
+签名明细：主应用 ReferenceXiongqiupingBtiva (com.translator.camera.clue) App ID 已注册，已有描述文件。能力匹配：App Groups（group.com.qiuping.qp）、Keychain Sharing、Group Activities（SharePlay）
+签名明细：LiveTranslationWatch (com.translator.camera.clue.watchkitapp) App ID 未查到完全匹配的记录，未取得可用描述文件。工程要求：App Groups（group.com.qiuping.qp）
+签名明细：LiveTranslationWatchWidgets (com.translator.camera.clue.watchkitapp.widgets) App ID 已注册，已有描述文件。额外能力：无额外声明
+Error: 签名预检失败（1 项）：LiveTranslationWatch (com.translator.camera.clue.watchkitapp) Bundle ID 查询未命中精确结果：expected=com.translator.camera.clue.watchkitapp returned=com.translator.camera.clue.watchkitapp.widgets | 待核对：LiveTranslationWatch (com.translator.camera.clue.watchkitapp) 暂无可用描述文件，能力未核实：App Groups（group.com.qiuping.qp） | 签名明细：主应用 ReferenceXiongqiupingBtiva (com.translator.camera.clue) App ID 已注册，已有描述文件。能力匹配：App Groups（group.com.qiuping.qp）、Keychain Sharing、Group Activities（SharePlay） | 签名明细：LiveTranslationWatch (com.translator.camera.clue.watchkitapp) App ID 未查到完全匹配的记录，未取得可用描述文件。工程要求：App Groups（group.com.qiuping.qp） | 签名明细：LiveTranslationWatchWidgets (com.translator.camera.clue.watchkitapp.widgets) App ID 已注册，已有描述文件。额外能力：无额外声明
